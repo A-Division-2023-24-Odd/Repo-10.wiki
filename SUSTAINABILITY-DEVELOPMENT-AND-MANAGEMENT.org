@@ -1,5 +1,0 @@
-# Embodied energy calculation
-| SL.NO | CONSTITUENTS | LENGTH | BREADTH | HEIGHT | RADIUS | VOLUME | WEIGHT | QUANTITY | TOTAL VOLUME | TOATL WEIGHT | UNIT OF EMBODIED |TOTAL EMBODIED|
-                                                                                                                       
-|-------|--------------|--------|---------|--------|--------|--------|--------|----------|--------------|--------------|------------------|--------------|
-|1| FOAM SHEET| 0.25|0.25|0.01|-|0.000625|0.0248|1|0.000625|0.0248|85|2.108

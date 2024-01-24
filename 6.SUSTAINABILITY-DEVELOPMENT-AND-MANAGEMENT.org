@@ -1,0 +1,24 @@
+# Embodied energy calculation
+| SL.NO | CONSTITUENTS | LENGTH(in m) | BREADTH(in m) | HEIGHT(in m) | DIAMETER(in m) | VOLUME(cubic meters) | WEIGHT(in kg) | QUANTITY | TOTAL VOLUME(incubic meters) | TOATL WEIGHT(in kg) | UNIT OF EMBODIED ENERGY |TOTAL EMBODIED ENERGY(in MJ/Kg)
+                                                                                                                       
+|-------|--------------|--------|---------|--------|--------|--------|--------|----------|--------------|--------------|------------------|--------------|
+|1| FOAM SHEET| 0.25|0.25|0.01|-|0.000625|0.0248|1|0.000625|0.0248|85|2.108|
+|02| ACRYLIC SHEET| 
+|1|BASE|0.25|0.25|0.005|-|0.0003|
+|2|GEAR 1|-|-|0.005|0.08|0.0013|
+|3|GEAR 2|-|-|0.005|0.03|0.0005|
+|4|ROTATING PART|-|-|0.005|0.2|0.0031|
+|5|CIRCULAR PART|-|-|0.01|0.1|0.0031|
+|6|STAND|0.08|0.08|0.01|-|0.0001|
+|7|COVER|0.11|0.23|0.005|-|0.0001|
+|8|SCOTCH YOKE|0.185|0.01|0.1|-|0.0002|
+|03|NUT AND BOLT|
+|1|M6|0.065|-|-|-|
+|2|M4|0.035|-|-|-|
+|3|M3|0.01|-|-|-|
+|4|M3|0.015|-|-|-|
+|5|M5|0.015|-|-|-|
+|6|M4|0.025|-|-|-|
+|04|L CLAMP|
+|1|1-inch L-Clamp|	0.025|	0.025|	0.002|-|0.0000025|	0.0193|	2|
+|2|1/2 inch L-Clamp|	0.02|	0.015|	0.002|-|0.0000006|	0.004665|2|
